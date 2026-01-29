@@ -8,7 +8,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: #333;
-    background-color: #f8f9fa;
+    background-color: #fafafa;
 }
 
 .container {
@@ -17,8 +17,8 @@ body {
     padding: 0 20px;
 }
 
-/* Header */
-.header {
+/* Header Styles */
+header {
     background: white;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     position: sticky;
@@ -26,218 +26,207 @@ body {
     z-index: 100;
 }
 
-.header .container {
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 20px;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.logo {
-    font-size: 1.8rem;
-    font-weight: bold;
-    color: #2563eb;
+.logo h1 {
+    color: #2c3e50;
+    font-size: 2rem;
+    font-weight: 700;
 }
 
-.nav {
+.nav-links {
     display: flex;
     gap: 2rem;
 }
 
-.nav-link {
+.nav-links a {
     text-decoration: none;
     color: #666;
     font-weight: 500;
-    transition: color 0.3s;
+    transition: color 0.3s ease;
 }
 
-.nav-link:hover {
-    color: #2563eb;
+.nav-links a:hover {
+    color: #3498db;
 }
 
-/* Hero Section */
-.hero {
-    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-    color: white;
+/* Hobby Selection Styles */
+.hobby-selection {
     padding: 4rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
     text-align: center;
 }
 
-.hero-title {
+.hobby-selection h2 {
     font-size: 3rem;
     margin-bottom: 1rem;
     font-weight: 700;
 }
 
-.hero-subtitle {
+.hobby-selection p {
     font-size: 1.2rem;
     margin-bottom: 3rem;
     opacity: 0.9;
 }
 
-.category-grid {
+.hobby-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
     max-width: 800px;
     margin: 0 auto;
 }
 
-.category-card {
+.hobby-card {
     background: rgba(255,255,255,0.1);
-    border: 2px solid rgba(255,255,255,0.2);
-    border-radius: 12px;
-    padding: 1.5rem;
+    padding: 2rem 1rem;
+    border-radius: 15px;
     cursor: pointer;
-    transition: all 0.3s;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
 }
 
-.category-card:hover,
-.category-card.active {
+.hobby-card:hover {
     background: rgba(255,255,255,0.2);
-    border-color: rgba(255,255,255,0.4);
-    transform: translateY(-2px);
+    transform: translateY(-5px);
 }
 
-.category-icon {
-    font-size: 2rem;
+.hobby-card.active {
+    background: rgba(255,255,255,0.25);
+    border: 2px solid white;
 }
 
-.category-name {
+.hobby-card h3 {
+    font-size: 1.2rem;
     font-weight: 600;
 }
 
-/* Main Content */
-.main {
-    padding: 3rem 0;
+/* Curated Items Styles */
+.curated-items {
+    padding: 4rem 0;
 }
 
-.main .container {
+.curated-items h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+}
+
+.items-grid {
     display: grid;
-    grid-template-columns: 250px 1fr;
-    gap: 3rem;
-}
-
-/* Filters */
-.filters {
-    background: white;
-    padding: 2rem;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    height: fit-content;
-    position: sticky;
-    top: 100px;
-}
-
-.filters-title {
-    font-size: 1.4rem;
-    margin-bottom: 1.5rem;
-    color: #2563eb;
-}
-
-.filter-group {
-    margin-bottom: 2rem;
-}
-
-.filter-label {
-    font-size: 1rem;
-    margin-bottom: 1rem;
-    color: #374151;
-}
-
-.filter-options {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.filter-btn {
-    background: #f3f4f6;
-    border: none;
-    padding: 0.75rem 1rem;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s;
-    text-align: left;
-    font-size: 0.9rem;
-}
-
-.filter-btn:hover {
-    background: #e5e7eb;
-}
-
-.filter-btn.active {
-    background: #2563eb;
-    color: white;
-}
-
-/* Products */
-.products-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 2rem;
-}
-
-.products-title {
-    font-size: 2rem;
-    color: #1f2937;
-}
-
-.products-count {
-    color: #6b7280;
-    font-size: 1rem;
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 2rem;
 }
 
-.product-card {
+.item-card {
     background: white;
-    border-radius: 12px;
+    border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
 }
 
-.product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+.item-card:hover {
+    transform: translateY(-10px);
 }
 
-.product-image {
-    position: relative;
-    height: 200px;
-    background: #f3f4f6;
+.item-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.item-content {
+    padding: 1.5rem;
+}
+
+.item-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.rating {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
 }
 
-.placeholder-image {
-    color: #9ca3af;
-    font-weight: 500;
+.stars {
+    color: #f39c12;
+    font-size: 1.2rem;
 }
 
-.expert-badge {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    background: #dc2626;
-    color: white;
-    padding: 0.4rem 0.8rem;
-    border-radius: 20px;
-    font-size: 0.8rem;
+.rating-text {
+    color: #666;
     font-weight: 600;
 }
 
-.product-info {
-    padding: 1.5rem
+.review {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #27ae60;
+    margin-bottom: 1rem;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+    background: #2980b9;
+}
+
+/* Footer Styles */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hobby-selection h2 {
+        font-size: 2rem;
+    }
+
+    .hobby-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
 }
